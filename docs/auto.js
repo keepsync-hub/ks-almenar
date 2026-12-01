@@ -3,7 +3,7 @@
    Lo que se edita a mano va en data.js, que n8n nunca toca. */
 
 const PORTAL_AUTO = {
-  "generado": "2026-11-28T10:01:23.146Z",
+  "generado": "2026-12-01T10:01:38.976Z",
   "eventos": [
     {
       "fecha": "2026-10-30",
@@ -103,6 +103,28 @@ const PORTAL_AUTO = {
       "lugar": null,
       "accion": "Retirar a las 14:50",
       "origen": "Francisca Bravo Hernández · 25-11-2026"
+    },
+    {
+      "fecha": "2026-12-04",
+      "curso": "cuartob",
+      "titulo": "Celebración de cumpleaños 2° semestre — Consejo de Curso",
+      "tipo": "Actividad",
+      "detalle": "Durante la hora de Consejo de Curso del viernes 4 se celebra a los niños y niñas que cumplieron años en el segundo semestre.",
+      "hora": null,
+      "lugar": null,
+      "accion": null,
+      "origen": "Francisca Bravo Hernández · 30-11-2026"
+    },
+    {
+      "fecha": "2026-12-04",
+      "curso": "cuartob",
+      "titulo": "Salida temprano — viernes 4 de diciembre (13:15)",
+      "tipo": "Actividad",
+      "detalle": "El viernes 4 la salida es a las 13:15, como todos los viernes. Corrección al horario anterior que indicaba 14:50 para toda la semana.",
+      "hora": "Salida 13:15",
+      "lugar": null,
+      "accion": "Retirar a las 13:15",
+      "origen": "Francisca Bravo Hernández · 30-11-2026"
     },
     {
       "fecha": "2026-12-09",
