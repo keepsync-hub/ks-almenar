@@ -13,7 +13,7 @@
    Lo que se edita a mano va en data.js, que n8n nunca toca. */
 
 const PORTAL_ESTADO = {
-  "revisado": "2026-12-18T07:01:00.222-03:00",
-  "ventanaDesde": "2026-12-17T05:01:00.222-03:00",
+  "revisado": "2026-12-19T07:01:00.339-03:00",
+  "ventanaDesde": "2026-12-18T05:01:00.339-03:00",
   "correos": 0
 };
